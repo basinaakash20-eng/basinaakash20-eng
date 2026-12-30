@@ -2,8 +2,8 @@
 
 <img src="assets/hero.svg" alt="Basina Akash | Developer portfolio | Build. Learn. Improve." width="100%"/>
 
-<a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-111314?style=for-the-badge&logo=github&logoColor=FDC57E" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-1C4286?style=for-the-badge&logo=linkedin&logoColor=FDC57E" alt="LinkedIn profile"/></a>
+<a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-051230?style=for-the-badge&logo=linkedin&logoColor=B6BFC1" alt="LinkedIn profile"/></a>
 
 **Welcome to my GitHub profile.**
 
@@ -120,20 +120,20 @@ Every public project from my [original project account](https://github.com/akash
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-1C4286?style=for-the-badge&logo=python&logoColor=FDC57E" alt="Python"/>
-<img src="https://img.shields.io/badge/C-111314?style=for-the-badge&logo=c&logoColor=FDC57E" alt="C"/>
-<img src="https://img.shields.io/badge/C%2B%2B-111314?style=for-the-badge&logo=cplusplus&logoColor=FDC57E" alt="C++"/>
-<img src="https://img.shields.io/badge/JavaScript-111314?style=for-the-badge&logo=javascript&logoColor=FDC57E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-1C4286?style=for-the-badge&logo=react&logoColor=FDC57E" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-111314?style=for-the-badge&logo=node.js&logoColor=FDC57E" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-111314?style=for-the-badge&logo=express&logoColor=FDC57E" alt="Express"/>
-<img src="https://img.shields.io/badge/Vite-1C4286?style=for-the-badge&logo=vite&logoColor=FDC57E" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-1C4286?style=for-the-badge&logo=tailwindcss&logoColor=FDC57E" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/pandas-111314?style=for-the-badge&logo=pandas&logoColor=FDC57E" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-1C4286?style=for-the-badge&logo=numpy&logoColor=FDC57E" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-1C4286?style=for-the-badge" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/AutoCAD-1C4286?style=for-the-badge&logo=autodesk&logoColor=FDC57E" alt="AutoCAD"/>
-<img src="https://img.shields.io/badge/MapLibre-1C4286?style=for-the-badge&logo=maplibre&logoColor=FDC57E" alt="MapLibre"/>
+<img src="https://img.shields.io/badge/Python-051230?style=for-the-badge&logo=python&logoColor=B6BFC1" alt="Python"/>
+<img src="https://img.shields.io/badge/C-051230?style=for-the-badge&logo=c&logoColor=B6BFC1" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-051230?style=for-the-badge&logo=cplusplus&logoColor=B6BFC1" alt="C++"/>
+<img src="https://img.shields.io/badge/JavaScript-051230?style=for-the-badge&logo=javascript&logoColor=B6BFC1" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-051230?style=for-the-badge&logo=react&logoColor=B6BFC1" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-051230?style=for-the-badge&logo=node.js&logoColor=B6BFC1" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-051230?style=for-the-badge&logo=express&logoColor=B6BFC1" alt="Express"/>
+<img src="https://img.shields.io/badge/Vite-051230?style=for-the-badge&logo=vite&logoColor=B6BFC1" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-051230?style=for-the-badge&logo=tailwindcss&logoColor=B6BFC1" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/pandas-051230?style=for-the-badge&logo=pandas&logoColor=B6BFC1" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-051230?style=for-the-badge&logo=numpy&logoColor=B6BFC1" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-051230?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/AutoCAD-051230?style=for-the-badge&logo=autodesk&logoColor=B6BFC1" alt="AutoCAD"/>
+<img src="https://img.shields.io/badge/MapLibre-051230?style=for-the-badge&logo=maplibre&logoColor=B6BFC1" alt="MapLibre"/>
 
 </div>
 
@@ -154,9 +154,9 @@ Every public project from my [original project account](https://github.com/akash
 
 <div align="center">
 
-<img src="assets/colour-notes.svg" width="100%" alt="Sanzo Wada combination 344: Cinnamon Buff, Deep Lyons Blue, Aconite Violet and Black" />
+<img src="assets/colour-notes.svg" width="100%" alt="Sanzo Wada combination 139: Deep Indigo, Salvia Blue and Neutral Gray" />
 
-<sub>Colour palette: Sanzo Wada’s <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>, <a href="https://wadapalettes.com/palette/344/">combination No. 344</a>. Four screen-converted colours; original artwork and dark composition.</sub>
+<sub>Colour palette: Sanzo Wada’s <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>, <a href="https://wadapalettes.com/palette/139/">combination No. 139</a>. Three screen-converted colours; original artwork and dark composition.</sub>
 
 **Thanks for exploring my work!**
 

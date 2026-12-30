@@ -1,35 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="362" viewBox="0 0 1120 362" role="img" aria-labelledby="title desc"><title id="title">Basina Akash — GitHub portfolio</title><desc id="desc">Sanzo Wada combination 344, black canvas with Deep Lyons Blue and Aconite Violet accents and Cinnamon Buff lettering.</desc>
-<rect width="1120" height="362" rx="14" fill="#111314"/>
-<rect x="1.5" y="1.5" width="1117" height="359" rx="13" stroke="#1C4286" stroke-width="3" fill="none"/>
-<g opacity=".15" stroke="#A36AA5" stroke-width="1">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="362" viewBox="0 0 1120 362" role="img" aria-labelledby="title desc"><title id="title">Basina Akash — GitHub portfolio</title><desc id="desc">Sanzo Wada combination 139: dark Deep Indigo with cool Salvia Blue and Neutral Gray.</desc>
+<rect width="1120" height="362" rx="14" fill="#051230"/>
+<rect x="1.5" y="1.5" width="1117" height="359" rx="13" stroke="#97ACC8" stroke-width="3" fill="none"/>
+<g opacity=".15" stroke="#97ACC8" stroke-width="1">
 <path d="M650 0V362"/><path d="M685 0V362"/><path d="M720 0V362"/><path d="M755 0V362"/><path d="M790 0V362"/><path d="M825 0V362"/><path d="M860 0V362"/><path d="M895 0V362"/><path d="M930 0V362"/><path d="M965 0V362"/><path d="M1000 0V362"/><path d="M1035 0V362"/><path d="M1070 0V362"/>
 <path d="M650 0H1120"/><path d="M650 42H1120"/><path d="M650 84H1120"/><path d="M650 126H1120"/><path d="M650 168H1120"/><path d="M650 210H1120"/><path d="M650 252H1120"/><path d="M650 294H1120"/><path d="M650 336H1120"/>
 </g>
-<g font-family="Arial, Helvetica, sans-serif" fill="#FDC57E">
+<g font-family="Arial, Helvetica, sans-serif" fill="#B6BFC1">
 <text x="42" y="47" font-size="14" font-weight="bold" letter-spacing="3">BASINA AKASH / GITHUB PORTFOLIO</text>
-<path d="M42 65H625" stroke="#A36AA5" stroke-opacity=".65" stroke-width="1"/>
+<path d="M42 65H625" stroke="#97ACC8" stroke-opacity=".65" stroke-width="1"/>
 <text x="39" y="148" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="78" letter-spacing="-3">Basina Akash</text>
 <text x="43" y="188" font-size="23" font-weight="bold">Developer &amp; Data Science Learner</text>
 <text x="43" y="226" font-size="18" opacity=".9">Data science  /  Full-stack development  /  Engineering</text>
 <text x="43" y="266" font-size="22" font-family="Georgia, serif" font-style="italic">Consistency builds mastery.</text>
-<path d="M42 285H625" stroke="#A36AA5" stroke-opacity=".5"/>
+<path d="M42 285H625" stroke="#97ACC8" stroke-opacity=".5"/>
 <text x="43" y="320" font-size="14" font-weight="bold" letter-spacing="1.8">@basinaakash20-eng</text>
 </g>
 <g transform="translate(666 31)">
-<rect width="422" height="300" rx="6" fill="#1C4286" fill-opacity=".24" stroke="#1C4286" stroke-width="1.5"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#FDC57E">
+<rect width="422" height="300" rx="6" fill="#97ACC8" fill-opacity=".11" stroke="#97ACC8" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#B6BFC1">
 <text x="20" y="28" font-size="12" font-weight="bold" letter-spacing="2">WORK / LEARN / BUILD</text>
-<path d="M20 42H402" stroke="#A36AA5" stroke-opacity=".7"/>
+<path d="M20 42H402" stroke="#97ACC8" stroke-opacity=".7"/>
 <text x="22" y="111" font-size="76" font-weight="bold" letter-spacing="-4">07</text>
 <text x="135" y="87" font-size="16" font-weight="bold">ORIGINAL PUBLIC</text>
 <text x="135" y="108" font-size="16" font-weight="bold">REPOSITORIES</text>
 <g font-size="16">
-<rect x="20" y="133" width="382" height="42" rx="3" fill="#1C4286"/><text x="31" y="160">01 / Applied projects</text><text x="387" y="160" text-anchor="end" font-weight="bold">03</text>
-<rect x="20" y="181" width="382" height="42" rx="3" fill="#111314" stroke="#A36AA5" stroke-opacity=".7"/><text x="31" y="208">02 / Programming</text><text x="387" y="208" text-anchor="end" font-weight="bold">03</text>
-<rect x="20" y="229" width="382" height="42" rx="3" fill="#111314" stroke="#1C4286"/><text x="31" y="256">03 / Engineering design</text><text x="387" y="256" text-anchor="end" font-weight="bold">01</text>
+<rect x="20" y="133" width="382" height="42" rx="3" fill="#97ACC8" fill-opacity=".22"/><text x="31" y="160">01 / Applied projects</text><text x="387" y="160" text-anchor="end" font-weight="bold">03</text>
+<rect x="20" y="181" width="382" height="42" rx="3" fill="#051230" stroke="#97ACC8" stroke-opacity=".7"/><text x="31" y="208">02 / Programming</text><text x="387" y="208" text-anchor="end" font-weight="bold">03</text>
+<rect x="20" y="229" width="382" height="42" rx="3" fill="#051230" stroke="#97ACC8"/><text x="31" y="256">03 / Engineering design</text><text x="387" y="256" text-anchor="end" font-weight="bold">01</text>
 </g>
 <text x="20" y="290" font-size="10" letter-spacing="1.1">PROJECT ACCOUNT: AKASHBASINA02-CLOUD</text>
 </g>
 </g>
-<rect x="435" y="308" width="45" height="14" fill="#FDC57E"/><rect x="480" y="308" width="45" height="14" fill="#1C4286"/><rect x="525" y="308" width="45" height="14" fill="#A36AA5"/><rect x="570" y="308" width="45" height="14" fill="#111314" stroke="#A36AA5" stroke-opacity=".65"/>
-</svg>
+<rect x="435" y="308" width="60" height="14" fill="#B6BFC1"/><rect x="495" y="308" width="60" height="14" fill="#97ACC8"/><rect x="555" y="308" width="60" height="14" fill="#051230" stroke="#97ACC8" stroke-opacity=".65"/></svg>
