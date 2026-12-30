@@ -1,11 +1,16 @@
 <div align="center">
 
-<img src="assets/hero-profile-v2.svg" width="100%" alt="Basina Akash | Data Science and Full-Stack Development"/>
+<a href="https://github.com/basinaakash20-eng"><img src="assets/hero-interactive-v3.svg" width="100%" alt="Basina Akash — developer portfolio"/></a>
 
-<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Project%20Account-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="Original project account"/></a>
-<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-051230?style=for-the-badge&logo=linkedin&logoColor=B6BFC1" alt="LinkedIn"/></a>
+<!-- Animated text powered by DenverCoder1's Readme Typing SVG: https://github.com/DenverCoder1/readme-typing-svg -->
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=B6BFC1&background=051230&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Full-Stack%20Development;Building%20practical%20AI%20and%20analytics%20projects;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Full-Stack Development; building practical projects; consistency builds mastery"/></a>
 
-[Featured work](#featured-work) · [Projects](#project-index) · [Skills](#skills-and-tools) · [GitHub stats](#github-in-numbers) · [Connect](#connect)
+<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="Explore my original projects"/></a>
+<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-051230?style=for-the-badge&logo=linkedin&logoColor=B6BFC1" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/basinaakash20-eng?tab=followers"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Follow&labelColor=051230&color=97ACC8&logo=github&logoColor=B6BFC1" alt="GitHub followers"/></a>
+<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Project%20stars&labelColor=051230&color=97ACC8&logo=github&logoColor=B6BFC1" alt="Live stars on Basiana-akash"/></a>
+
+**[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
 </div>
 
@@ -19,7 +24,11 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 
 > Consistency builds mastery.
 
-## Featured work
+<sub>Click any section title to expand or collapse it. Project cards and technology badges are clickable.</sub>
+
+<a id="featured-work"></a>
+<details open>
+<summary><h2>Featured work</h2></summary>
 
 <div align="center">
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/polarconnect-card.svg" width="32%" alt="POLARCONNECT — source and documentation"/></a>
@@ -27,7 +36,9 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/sales-card.svg" width="32%" alt="Smart Sales Analyzers — source and documentation"/></a>
 </div>
 
-### 01 / POLARCONNECT
+<details>
+<summary><b>01 / POLARCONNECT — project details</b></summary>
+
 **Antarctic research station digital twin and decision support**
 
 A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
@@ -45,7 +56,11 @@ A prototype for studying resource forecasting, operational risks and predictive 
 
 </details>
 
-### 02 / TourInsight
+</details>
+
+<details>
+<summary><b>02 / TourInsight — project details</b></summary>
+
 **Smart travel planning, mapping and assistance**
 
 A full-stack travel-planning prototype documented as a Smart India Hackathon project. It combines personalized itineraries, budget planning, mapping and travel safety.
@@ -63,7 +78,11 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 
 </details>
 
-### 03 / Smart Sales Analyzers
+</details>
+
+<details>
+<summary><b>03 / Smart Sales Analyzers — project details</b></summary>
+
 **Python analytics, simulation and business reports**
 
 A Python-only retail analytics toolkit documented as a CSE Data Science project, transforming raw data into KPIs, charts, what-if scenarios and an HTML report.
@@ -81,7 +100,15 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 
 </details>
 
-## Project index
+</details>
+
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/View-All%20Repositories-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="View all repositories"/></a>
+
+</details>
+
+<a id="project-index"></a>
+<details open>
+<summary><h2>Complete project index · 7 projects</h2></summary>
 
 All seven public projects from my [original project account](https://github.com/akashbasina02-cloud), organized by focus.
 
@@ -95,19 +122,23 @@ All seven public projects from my [original project account](https://github.com/
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Programming | C++ · Console game · Score logic |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning |
 
-## Skills and tools
+</details>
+
+<a id="skills-and-tools"></a>
+<details open>
+<summary><h2>Skills and tools</h2></summary>
 
 <div align="center">
-<img src="https://img.shields.io/badge/Python-051230?style=for-the-badge&logo=python&logoColor=B6BFC1" alt="Python"/>
-<img src="https://img.shields.io/badge/C-051230?style=for-the-badge&logo=c&logoColor=B6BFC1" alt="C"/>
-<img src="https://img.shields.io/badge/C%2B%2B-051230?style=for-the-badge&logo=cplusplus&logoColor=B6BFC1" alt="C++"/>
-<img src="https://img.shields.io/badge/JavaScript-051230?style=for-the-badge&logo=javascript&logoColor=B6BFC1" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-051230?style=for-the-badge&logo=react&logoColor=B6BFC1" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-051230?style=for-the-badge&logo=node.js&logoColor=B6BFC1" alt="Node.js"/>
-<img src="https://img.shields.io/badge/pandas-051230?style=for-the-badge&logo=pandas&logoColor=B6BFC1" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-051230?style=for-the-badge&logo=numpy&logoColor=B6BFC1" alt="NumPy"/>
-<img src="https://img.shields.io/badge/GitHub-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="GitHub"/>
-<img src="https://img.shields.io/badge/AutoCAD-051230?style=for-the-badge&logo=autodesk&logoColor=B6BFC1" alt="AutoCAD"/>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/Python-051230?style=for-the-badge&logo=python&logoColor=B6BFC1" alt="Python"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC&type=repositories"><img src="https://img.shields.io/badge/C-051230?style=for-the-badge&logo=c&logoColor=B6BFC1" alt="C"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC%2B%2B&type=repositories"><img src="https://img.shields.io/badge/C%2B%2B-051230?style=for-the-badge&logo=cplusplus&logoColor=B6BFC1" alt="C++"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/JavaScript-051230?style=for-the-badge&logo=javascript&logoColor=B6BFC1" alt="JavaScript"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/React-051230?style=for-the-badge&logo=react&logoColor=B6BFC1" alt="React"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/Node.js-051230?style=for-the-badge&logo=node.js&logoColor=B6BFC1" alt="Node.js"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/pandas-051230?style=for-the-badge&logo=pandas&logoColor=B6BFC1" alt="pandas"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/NumPy-051230?style=for-the-badge&logo=numpy&logoColor=B6BFC1" alt="NumPy"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/GitHub-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="GitHub"/></a>
+<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/AutoCAD-051230?style=for-the-badge&logo=autodesk&logoColor=B6BFC1" alt="AutoCAD"/></a>
 </div>
 
 | Focus | Demonstrated in my projects |
@@ -119,7 +150,11 @@ All seven public projects from my [original project account](https://github.com/
 | Quality | Unit tests, documentation, reproducible project outputs |
 | Engineering | AutoCAD, projections, digital-twin concepts |
 
-## GitHub in numbers
+</details>
+
+<a id="github-in-numbers"></a>
+<details open>
+<summary><h2>GitHub in numbers</h2></summary>
 
 <img src="assets/github-metrics.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and earned repository stars" width="100%"/>
 
@@ -129,13 +164,22 @@ All seven public projects from my [original project account](https://github.com/
 
 [Portfolio account activity](https://github.com/basinaakash20-eng) · [Original project account activity](https://github.com/akashbasina02-cloud)
 
-## Connect
+<a href="https://github.com/basinaakash20-eng?tab=repositories"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Portfolio%20followers&labelColor=051230&color=97ACC8" alt="Portfolio followers"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Project%20account%20followers&labelColor=051230&color=97ACC8" alt="Original project account followers"/></a>
+
+</details>
+
+<a id="connect"></a>
+<details open>
+<summary><h2>Connect</h2></summary>
 
 - [LinkedIn: Akash Basina](https://www.linkedin.com/in/akash-basina-4b3346393?)
 - [Original project account](https://github.com/akashbasina02-cloud)
 - [Portfolio repository](https://github.com/basinaakash20-eng/basinaakash20-eng)
 
 If a project is useful to you, a GitHub star or constructive feedback is appreciated.
+
+</details>
 
 <div align="center">
 
