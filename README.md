@@ -2,8 +2,8 @@
 
 <img src="assets/hero.svg" alt="Basina Akash | Developer portfolio | Build. Learn. Improve." width="100%"/>
 
-<a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-283B36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-B84434?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
+<a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-303B37?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-69343B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
 
 **“Consistency builds mastery.”**
 
@@ -40,7 +40,12 @@ My projects include a travel-planning prototype built for Smart India Hackathon,
 ### 01 · POLARCONNECT
 **Digital twin and decision support for Antarctic research stations**
 
+<details>
+<summary>View actual project screenshots</summary>
+
 [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/POLARCONNECT/main/assets/images/00-polarconnect-presentation-visual.png" width="100%" alt="POLARCONNECT presentation"/>](https://github.com/akashbasina02-cloud/POLARCONNECT)
+
+</details>
 
 A station-management prototype that brings resource monitoring, fault forecasting and operational decision support into a single interface. It aims to reduce repetitive monitoring and avoidable maintenance work so research teams can focus on science.
 
@@ -56,7 +61,12 @@ A station-management prototype that brings resource monitoring, fault forecastin
 ### 02 · TourInsight
 **Smart, safe and personalized travel companion**
 
+<details>
+<summary>View actual project screenshots</summary>
+
 [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/itinerary-overview.png" width="48%" alt="TourInsight itinerary overview"/>](https://github.com/akashbasina02-cloud/TourInsight) [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/budget.png" width="48%" alt="TourInsight budget interface"/>](https://github.com/akashbasina02-cloud/TourInsight)
+
+</details>
 
 A full-stack travel companion prototype developed as part of a Smart India Hackathon project. It combines planning, interactive maps, safety information and trip assistance in one workflow.
 
@@ -72,7 +82,12 @@ A full-stack travel companion prototype developed as part of a Smart India Hacka
 ### 03 · Smart Sales Analyzers
 **Python-powered retail analytics and business reporting**
 
+<details>
+<summary>View actual project screenshots</summary>
+
 [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/smart-sales-analyzers-python/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer/outputs/02_kpi_dashboard_overview.png" width="100%" alt="Retail sales KPI dashboard and charts"/>](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python)
+
+</details>
 
 A Python-only project for transforming retail sales data into meaningful business insights. It includes interactive filters, scenario simulation, natural-language queries and a downloadable HTML report.
 
@@ -103,20 +118,20 @@ Every public project from my [original project account](https://github.com/akash
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-274B5A?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C-283B36?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/C%2B%2B-283B36?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/JavaScript-E1B462?style=for-the-badge&logo=javascript&logoColor=283B36" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-274B5A?style=for-the-badge&logo=react&logoColor=E1B462" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-283B36?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-283B36?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/Vite-B84434?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-274B5A?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/pandas-283B36?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-B84434?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-274B5A?style=for-the-badge" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/AutoCAD-B84434?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
-<img src="https://img.shields.io/badge/MapLibre-274B5A?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre"/>
+<img src="https://img.shields.io/badge/Python-263E4A?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-303B37?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-303B37?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/JavaScript-695338?style=for-the-badge&logo=javascript&logoColor=E7DCC5" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-263E4A?style=for-the-badge&logo=react&logoColor=E7DCC5" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-303B37?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-303B37?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/Vite-69343B?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-263E4A?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/pandas-303B37?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-69343B?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-263E4A?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/AutoCAD-69343B?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
+<img src="https://img.shields.io/badge/MapLibre-263E4A?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre"/>
 
 </div>
 
@@ -137,9 +152,9 @@ Every public project from my [original project account](https://github.com/akash
 
 <div align="center">
 
-<img src="assets/colour-notes.svg" width="100%" alt="Original six-color palette: ink green, cinnabar, ochre, jade, indigo, and rose" />
+<img src="assets/colour-notes.svg" width="100%" alt="Original six-color dark palette: charcoal, oxblood, antique bronze, forest green, slate indigo and plum" />
 
-<sub>Visual direction inspired by Sanzo Wada’s <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>. Original palette and vector artwork.</sub>
+<sub>Visual direction inspired by Sanzo Wada’s <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>. Original dark palette and vector artwork.</sub>
 
 **Thanks for exploring my work!**
 

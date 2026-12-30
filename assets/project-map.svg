@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="400" viewBox="0 0 1120 400" role="img" aria-labelledby="title desc"><title id="title">Seven original repositories — portfolio index</title><desc id="desc">Three applied projects, three programming practice repositories and one engineering design repository. The segment widths reflect 3, 3, and 1.</desc>
-<rect width="1120" height="400" fill="#F3E9D7"/><rect x="14" y="14" width="1092" height="372" fill="none" stroke="#283B36" stroke-width="1.4"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#283B36">
+<rect width="1120" height="400" fill="#171D1C"/><rect x="14" y="14" width="1092" height="372" fill="none" stroke="#D8CEB8" stroke-width="1.4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#D8CEB8">
 <text x="37" y="42" font-size="13" letter-spacing="3" font-weight="bold">INDEX / PROJECT FAMILIES</text>
 <text x="1084" y="42" font-size="12" text-anchor="end" letter-spacing="1">SOURCE ACCOUNT · 30 DEC 2026</text>
-<path d="M37 53H1084" stroke="#283B36" stroke-width="1.2"/>
+<path d="M37 53H1084" stroke="#D8CEB8" stroke-width="1.2"/>
 <text x="36" y="125" font-size="78" font-weight="bold" font-family="Georgia, serif">07</text><text x="155" y="101" font-size="27" font-weight="bold">Original public repositories</text>
 <text x="157" y="128" font-size="16">Three areas, one learning journey.</text>
-<rect x="37" y="151" width="448" height="26" fill="#B84434"/><rect x="485" y="151" width="449" height="26" fill="#274B5A"/><rect x="934" y="151" width="150" height="26" fill="#E1B462"/>
-<text x="261" y="169" font-size="13" text-anchor="middle" fill="#FFF8EB" font-weight="bold">3 / 7</text><text x="710" y="169" font-size="13" text-anchor="middle" fill="#FFF8EB" font-weight="bold">3 / 7</text><text x="1009" y="169" font-size="13" text-anchor="middle" font-weight="bold">1 / 7</text>
+<rect x="37" y="151" width="448" height="26" fill="#69343B"/><rect x="485" y="151" width="449" height="26" fill="#263E4A"/><rect x="934" y="151" width="150" height="26" fill="#695338"/>
+<text x="261" y="169" font-size="13" text-anchor="middle" fill="#E7DCC5" font-weight="bold">3 / 7</text><text x="710" y="169" font-size="13" text-anchor="middle" fill="#E7DCC5" font-weight="bold">3 / 7</text><text x="1009" y="169" font-size="13" text-anchor="middle" font-weight="bold">1 / 7</text>
 <g transform="translate(37 193)">
-<rect width="336" height="167" fill="#B84434"/><text x="20" y="34" font-size="22" fill="#FFF8EB" font-weight="bold">01 / Applied projects</text>
-<path d="M20 49H316" stroke="#FFF8EB" stroke-opacity=".6"/>
-<g fill="#FFF8EB" font-size="18"><text x="20" y="77">POLARCONNECT</text><text x="20" y="108">TourInsight</text><text x="20" y="139">Smart Sales Analyzers</text></g>
+<rect width="336" height="167" fill="#69343B"/><text x="20" y="34" font-size="22" fill="#E7DCC5" font-weight="bold">01 / Applied projects</text>
+<path d="M20 49H316" stroke="#E7DCC5" stroke-opacity=".6"/>
+<g fill="#E7DCC5" font-size="18"><text x="20" y="77">POLARCONNECT</text><text x="20" y="108">TourInsight</text><text x="20" y="139">Smart Sales Analyzers</text></g>
 </g>
 <g transform="translate(392 193)">
-<rect width="336" height="167" fill="#274B5A"/><text x="20" y="34" font-size="22" fill="#FFF8EB" font-weight="bold">02 / Programming</text>
-<path d="M20 49H316" stroke="#FFF8EB" stroke-opacity=".6"/>
-<g fill="#FFF8EB" font-size="18"><text x="20" y="77">Python Practice</text><text x="20" y="108">C Programming</text><text x="20" y="139">Quiz Game (C++)</text></g>
+<rect width="336" height="167" fill="#263E4A"/><text x="20" y="34" font-size="22" fill="#E7DCC5" font-weight="bold">02 / Programming</text>
+<path d="M20 49H316" stroke="#E7DCC5" stroke-opacity=".6"/>
+<g fill="#E7DCC5" font-size="18"><text x="20" y="77">Python Practice</text><text x="20" y="108">C Programming</text><text x="20" y="139">Quiz Game (C++)</text></g>
 </g>
 <g transform="translate(747 193)">
-<rect width="337" height="167" fill="#E1B462"/><text x="20" y="34" font-size="22" font-weight="bold">03 / Engineering design</text>
-<path d="M20 49H317" stroke="#283B36" stroke-opacity=".6"/>
+<rect width="337" height="167" fill="#695338"/><text x="20" y="34" font-size="22" font-weight="bold">03 / Engineering design</text>
+<path d="M20 49H317" stroke="#D8CEB8" stroke-opacity=".6"/>
 <g font-size="18"><text x="20" y="77">AutoCAD Basic Drawings</text><text x="20" y="108">Projections · Solids</text><text x="20" y="139">Dimensioning</text></g>
 </g>
 </g></svg>
