@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc"><title id="title">Basina Akash — Developer and Data Science Learner</title><desc id="desc">Professional cool-toned portfolio hero using Sanzo Wada colour combination 139, featuring three areas of project work.</desc>
+<rect width="1120" height="350" rx="16" fill="#051230"/>
+<rect x="1.5" y="1.5" width="1117" height="347" rx="15" fill="none" stroke="#97ACC8" stroke-opacity=".6" stroke-width="2"/>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#97ACC8" stroke-opacity=".09"/></pattern><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#97ACC8" stop-opacity=".16"/><stop offset="1" stop-color="#051230" stop-opacity=".05"/></linearGradient></defs>
+<rect x="665" y="12" width="443" height="326" rx="12" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#B6BFC1">
+<text x="42" y="38" font-size="13" letter-spacing="2.6" font-weight="bold" fill="#97ACC8">G I T H U B   /   D E V E L O P E R   P O R T F O L I O</text>
+<path d="M42 56H630" stroke="#97ACC8" stroke-opacity=".55"/>
+<text x="39" y="140" font-size="74" letter-spacing="-3" font-weight="bold">Basina Akash</text>
+<text x="43" y="183" font-size="23" font-weight="bold">Data Science &amp; Full-Stack Development</text>
+<text x="43" y="218" font-size="17" fill="#97ACC8">Building useful software through projects and practice.</text>
+<text x="43" y="255" font-size="20" font-family="Georgia, serif" font-style="italic">Consistency builds mastery.</text>
+<path d="M42 276H630" stroke="#97ACC8" stroke-opacity=".45"/>
+<text x="43" y="310" font-size="14" font-weight="bold" letter-spacing="1.3">@basinaakash20-eng</text>
+<rect x="43" y="321" width="60" height="3" rx="1" fill="#B6BFC1"/><rect x="104" y="321" width="60" height="3" rx="1" fill="#97ACC8"/><rect x="165" y="321" width="60" height="3" rx="1" fill="#97ACC8" fill-opacity=".25"/>
+</g>
+<g transform="translate(670 30)">
+<rect width="410" height="289" rx="12" fill="url(#glow)" stroke="#97ACC8" stroke-opacity=".65"/>
+<text x="24" y="32" font-family="Arial" font-size="12" fill="#97ACC8" font-weight="bold" letter-spacing="2">SELECTED WORK</text>
+<path d="M24 45H386" stroke="#97ACC8" stroke-opacity=".45"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#B6BFC1">
+<g transform="translate(24 60)"><rect width="362" height="56" rx="7" fill="#97ACC8" fill-opacity=".09" stroke="#97ACC8" stroke-opacity=".40"/><rect width="3.5" height="56" rx="2" fill="#97ACC8"/><text x="14" y="23" font-weight="bold" font-size="17">POLARCONNECT</text><text x="14" y="43" font-size="13" fill="#97ACC8">Digital twin · Simulation</text><text x="344" y="34" font-size="17" text-anchor="end" font-family="monospace">01</text></g><g transform="translate(24 128)"><rect width="362" height="56" rx="7" fill="#97ACC8" fill-opacity=".09" stroke="#97ACC8" stroke-opacity=".40"/><rect width="3.5" height="56" rx="2" fill="#97ACC8"/><text x="14" y="23" font-weight="bold" font-size="17">TourInsight</text><text x="14" y="43" font-size="13" fill="#97ACC8">Full-stack · Travel technology</text><text x="344" y="34" font-size="17" text-anchor="end" font-family="monospace">02</text></g><g transform="translate(24 196)"><rect width="362" height="56" rx="7" fill="#97ACC8" fill-opacity=".09" stroke="#97ACC8" stroke-opacity=".40"/><rect width="3.5" height="56" rx="2" fill="#97ACC8"/><text x="14" y="23" font-weight="bold" font-size="17">Smart Sales Analyzers</text><text x="14" y="43" font-size="13" fill="#97ACC8">Python · Analytics</text><text x="344" y="34" font-size="17" text-anchor="end" font-family="monospace">03</text></g>
+<text x="24" y="278" font-size="10" fill="#97ACC8" letter-spacing="1">PORTFOLIO / SEVEN ORIGINAL PUBLIC PROJECTS</text>
+</g>
+</g></svg>
