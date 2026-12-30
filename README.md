@@ -143,16 +143,22 @@ All seven public projects from my [original project account](https://github.com/
 <summary><h2>Skills and tools</h2></summary>
 
 <div align="center">
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/Python-051230?style=for-the-badge&logo=python&logoColor=B6BFC1" alt="Python"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC&type=repositories"><img src="https://img.shields.io/badge/C-051230?style=for-the-badge&logo=c&logoColor=B6BFC1" alt="C"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC%2B%2B&type=repositories"><img src="https://img.shields.io/badge/C%2B%2B-051230?style=for-the-badge&logo=cplusplus&logoColor=B6BFC1" alt="C++"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/JavaScript-051230?style=for-the-badge&logo=javascript&logoColor=B6BFC1" alt="JavaScript"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/React-051230?style=for-the-badge&logo=react&logoColor=B6BFC1" alt="React"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/Node.js-051230?style=for-the-badge&logo=node.js&logoColor=B6BFC1" alt="Node.js"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/pandas-051230?style=for-the-badge&logo=pandas&logoColor=B6BFC1" alt="pandas"/></a>
-<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/NumPy-051230?style=for-the-badge&logo=numpy&logoColor=B6BFC1" alt="NumPy"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/GitHub-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="GitHub"/></a>
-<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/AutoCAD-051230?style=for-the-badge&logo=autodesk&logoColor=B6BFC1" alt="AutoCAD"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD343" alt="Python"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC&type=repositories"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=FFFFFF" alt="C"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC%2B%2B&type=repositories"><img src="https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF" alt="C++"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=202020" alt="JavaScript"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=FFFFFF" alt="Node.js"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/pandas-5A2A83?style=for-the-badge&logo=pandas&logoColor=FFFFFF" alt="pandas"/></a>
+<a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=FFFFFF" alt="NumPy"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/AutoCAD-C42636?style=for-the-badge&logo=autodesk&logoColor=FFFFFF" alt="AutoCAD"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFFFFF" alt="Vite"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/Express-353535?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/Matplotlib-1976D2?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Matplotlib"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/MapLibre-3B82F6?style=for-the-badge&logo=maplibre&logoColor=FFFFFF" alt="MapLibre"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/OpenStreetMap-69A93A?style=for-the-badge&logo=openstreetmap&logoColor=FFFFFF" alt="OpenStreetMap"/></a>
 </div>
 
 | Focus | Demonstrated in my projects |
