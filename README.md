@@ -5,7 +5,9 @@
 <a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-303B37?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-69343B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
 
-**“Consistency builds mastery.”**
+**Welcome to my GitHub profile.**
+
+*“Consistency builds mastery.”*
 
 [About me](#about-me) · [Featured projects](#featured-projects) · [All repositories](#all-repositories) · [Tech stack](#tech-stack) · [Connect](#connect)
 
