@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://github.com/basinaakash20-eng"><img src="assets/hero-interactive-v3.svg" width="100%" alt="Basina Akash — developer portfolio"/></a>
+<a href="https://github.com/basinaakash20-eng"><img src="assets/hero-spectrum.svg" width="100%" alt="Basina Akash — developer portfolio"/></a>
 
 <!-- Animated text powered by DenverCoder1's Readme Typing SVG: https://github.com/DenverCoder1/readme-typing-svg -->
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=B6BFC1&background=051230&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Full-Stack%20Development;Building%20practical%20AI%20and%20analytics%20projects;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Full-Stack Development; building practical projects; consistency builds mastery"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Full-Stack%20Development;Building%20practical%20AI%20and%20analytics%20projects;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Full-Stack Development; building practical projects; consistency builds mastery"/></a>
 
-<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="Explore my original projects"/></a>
-<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-051230?style=for-the-badge&logo=linkedin&logoColor=B6BFC1" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/basinaakash20-eng?tab=followers"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Follow&labelColor=051230&color=97ACC8&logo=github&logoColor=B6BFC1" alt="GitHub followers"/></a>
-<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Project%20stars&labelColor=051230&color=97ACC8&logo=github&logoColor=B6BFC1" alt="Live stars on Basiana-akash"/></a>
+<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my original projects"/></a>
+<a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/basinaakash20-eng?tab=followers"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
+<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Project%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Live stars on Basiana-akash"/></a>
 
 **[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
@@ -31,9 +31,10 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <summary><h2>Featured work</h2></summary>
 
 <div align="center">
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/polarconnect-card.svg" width="32%" alt="POLARCONNECT — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/tourinsight-card.svg" width="32%" alt="TourInsight — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/sales-card.svg" width="32%" alt="Smart Sales Analyzers — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="assets/polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="assets/tourinsight-spectrum.svg" width="24%" alt="TourInsight — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="assets/sales-spectrum.svg" width="24%" alt="Smart Sales Analyzers — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="assets/quiz-spectrum.svg" width="24%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
 
 <details>
@@ -116,7 +117,7 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 </details>
 
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/View-All%20Repositories-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="View all repositories"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/View-All%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View all repositories"/></a>
 
 </details>
 
@@ -176,16 +177,16 @@ All seven public projects from my [original project account](https://github.com/
 <details open>
 <summary><h2>GitHub in numbers</h2></summary>
 
-<img src="assets/github-metrics.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and earned repository stars" width="100%"/>
+<img src="assets/github-metrics-spectrum.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and earned repository stars" width="100%"/>
 
 <sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by repository count on the original account; the source account's AutoCAD repo has no language classification. Public stars are the total earned across the two accounts at the dated snapshot.</sub>
 
-<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Community%20stars&color=051230&logo=github&logoColor=B6BFC1" alt="Live repository stars for Basiana-akash"/></a>
+<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Community%20stars&color=DB2777&logo=github&logoColor=FA93BC" alt="Live repository stars for Basiana-akash"/></a>
 
 [Portfolio account activity](https://github.com/basinaakash20-eng) · [Original project account activity](https://github.com/akashbasina02-cloud)
 
-<a href="https://github.com/basinaakash20-eng?tab=repositories"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Portfolio%20followers&labelColor=051230&color=97ACC8" alt="Portfolio followers"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Project%20account%20followers&labelColor=051230&color=97ACC8" alt="Original project account followers"/></a>
+<a href="https://github.com/basinaakash20-eng?tab=repositories"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Portfolio%20followers&labelColor=171329&color=7C3AED" alt="Portfolio followers"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Project%20account%20followers&labelColor=171329&color=16A085" alt="Original project account followers"/></a>
 
 </details>
 
@@ -203,10 +204,8 @@ If a project is useful to you, a GitHub star or constructive feedback is appreci
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/colour-notes.svg" width="100%" alt="Sanzo Wada combination 139: Deep Indigo, Salvia Blue and Neutral Gray"/>
-
-<sub>Visual palette: Sanzo Wada’s <a href="https://wadapalettes.com/palette/139/">colour combination No. 139</a> from <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>. Original artwork; no warm shades in the custom graphics.</sub>
-
 **Build. Learn. Improve.**
+
+<sub>Original visual identity · Midnight spectrum</sub>
 
 </div>
