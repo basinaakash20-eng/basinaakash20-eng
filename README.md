@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Basina Akash | Developer portfolio | Build. Learn. Improve." width="100%"/>
+<img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/hero.svg" alt="Basina Akash | Developer portfolio | Build. Learn. Improve." width="100%"/>
 
 <a href="https://github.com/basinaakash20-eng"><img src="https://img.shields.io/badge/GitHub-basinaakash20--eng-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="GitHub profile"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Basina-051230?style=for-the-badge&logo=linkedin&logoColor=B6BFC1" alt="LinkedIn profile"/></a>
@@ -25,15 +25,15 @@ My projects include a travel-planning prototype built for Smart India Hackathon,
 
 ## Portfolio at a glance
 
-<img src="assets/project-map.svg" alt="Seven public projects: three applied projects, three programming practice projects, and one engineering design repository, as of 30 December 2026." width="100%"/>
+<img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/project-map.svg" alt="Seven public projects: three applied projects, three programming practice projects, and one engineering design repository, as of 30 December 2026." width="100%"/>
 
 ## Featured projects
 
 <div align="center">
 
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="assets/polarconnect-card.svg" width="32%" alt="POLARCONNECT digital twin and simulation" /></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="assets/tourinsight-card.svg" width="32%" alt="TourInsight travel and maps" /></a>
-<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="assets/sales-card.svg" width="32%" alt="Smart Sales Analyzers Python retail analytics" /></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/polarconnect-card.svg" width="32%" alt="POLARCONNECT digital twin and simulation" /></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/tourinsight-card.svg" width="32%" alt="TourInsight travel and maps" /></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/sales-card.svg" width="32%" alt="Smart Sales Analyzers Python retail analytics" /></a>
 
 </div>
 
@@ -154,7 +154,7 @@ Every public project from my [original project account](https://github.com/akash
 
 <div align="center">
 
-<img src="assets/colour-notes.svg" width="100%" alt="Sanzo Wada combination 139: Deep Indigo, Salvia Blue and Neutral Gray" />
+<img src="https://raw.githubusercontent.com/basinaakash20-eng/basinaakash20-eng/51caa3f68121ecb79050c599888d06d837440302/assets/colour-notes.svg" width="100%" alt="Sanzo Wada combination 139: Deep Indigo, Salvia Blue and Neutral Gray" />
 
 <sub>Colour palette: Sanzo Wada’s <a href="https://en.seigensha.com/books/978-4-86152-247-5/">A Dictionary of Color Combinations</a>, <a href="https://wadapalettes.com/palette/139/">combination No. 139</a>. Three screen-converted colours; original artwork and dark composition.</sub>
 
