@@ -102,6 +102,20 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 
 </details>
 
+<details>
+<summary><b>04 / Quiz Game — C++ application project</b></summary>
+
+**Interactive console-based quiz application**
+
+A C++ project that presents multiple-choice questions, accepts answers, calculates scores and displays final results. Players can restart and play again.
+
+- **Features:** multiple-choice questions, answer input, score tracking and replay.
+- **Implementation:** C++ console application.
+
+[Explore the Quiz Game repository →](https://github.com/akashbasina02-cloud/Quiz-game)
+
+</details>
+
 <a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/badge/View-All%20Repositories-051230?style=for-the-badge&logo=github&logoColor=B6BFC1" alt="View all repositories"/></a>
 
 </details>
@@ -117,9 +131,9 @@ All seven public projects from my [original project account](https://github.com/
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting |
+| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay |
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals |
-| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Programming | C++ · Console game · Score logic |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning |
 
 </details>
