@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+  <title id="title">Basina Akash developer portfolio</title><desc id="desc">Dark navy banner with teal and lavender graphics, name and portfolio tagline</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B32"/><stop offset="1" stop-color="#080F1F"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60E6D0"/><stop offset="1" stop-color="#A5A5FF"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8FA5D3" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="338" rx="24" fill="url(#bg)" stroke="#263751"/>
+  <rect x="2" y="2" width="1116" height="336" rx="24" fill="url(#grid)"/>
+  <g stroke="#8298C2" fill="none" opacity=".42"><circle cx="933" cy="169" r="112"/><circle cx="933" cy="169" r="85"/><ellipse cx="933" cy="169" rx="126" ry="53" transform="rotate(-30 933 169)"/><ellipse cx="933" cy="169" rx="126" ry="53" transform="rotate(30 933 169)"/></g>
+  <circle cx="933" cy="169" r="50" fill="#182A43" stroke="#60E6D0" stroke-width="2"/>
+  <path d="M919 155l-18 14 18 14 M947 155l18 14-18 14 M941 150l-16 38" stroke="#60E6D0" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="821" cy="164" r="6" fill="#60E6D0"/><circle cx="1003" cy="84" r="7" fill="#A5A5FF"/><circle cx="1020" cy="221" r="5" fill="#60E6D0"/>
+  <rect x="56" y="42" width="228" height="34" rx="17" fill="#172F44" stroke="#2C5F65"/>
+  <circle cx="77" cy="59" r="4" fill="#60E6D0"/>
+  <text x="91" y="64" fill="#A4F4E7" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+  <text x="54" y="155" fill="#F6F8FF" font-family="Arial,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2">Basina Akash</text>
+  <rect x="57" y="178" width="100" height="5" rx="2" fill="url(#accent)"/>
+  <text x="57" y="222" fill="#D0DCEF" font-family="Arial,sans-serif" font-size="24">Data science  /  Full-stack  /  Engineering</text>
+  <text x="57" y="268" fill="#9AAEC9" font-family="Arial,sans-serif" font-size="21">Build. Learn. Improve.</text>
+  <text x="57" y="308" fill="#60E6D0" font-family="monospace" font-size="15">@basinaakash20-eng</text>
+</svg>
