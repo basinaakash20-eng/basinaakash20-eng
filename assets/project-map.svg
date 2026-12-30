@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="348" viewBox="0 0 1120 348" role="img" aria-labelledby="title">
+  <title id="title">Portfolio breakdown: 7 original original public repositories, 3 applied projects, 3 programming practice projects, 1 engineering design project</title>
+  <rect x="1" y="1" width="1118" height="346" rx="24" fill="#0D1728" stroke="#263751"/>
+  <g font-family="Arial,sans-serif">
+    <text x="36" y="39" fill="#8CA3C6" font-size="14" font-weight="bold" letter-spacing="2">PORTFOLIO SNAPSHOT</text>
+    <text x="36" y="97" fill="#F5F7FE" font-size="48" font-weight="bold">7</text><text x="91" y="91" fill="#D2E1F4" font-size="20">original public repositories</text>
+    <text x="1082" y="88" text-anchor="end" fill="#8CA3C6" font-size="13">30 DEC 2026 · SOURCE ACCOUNT</text>
+    <rect x="36" y="112" width="1048" height="12" rx="6" fill="#172840"/>
+    <rect x="36" y="112" width="445" height="12" rx="6" fill="#60E6D0"/>
+    <rect x="485" y="112" width="445" height="12" rx="6" fill="#A5A5FF"/>
+    <rect x="934" y="112" width="150" height="12" rx="6" fill="#FFD291"/>
+    <g>
+      <rect x="36" y="145" width="336" height="165" rx="16" fill="#142638" stroke="#295654"/>
+      <text x="57" y="181" fill="#60E6D0" font-size="30" font-weight="bold">03</text><text x="118" y="179" fill="#F5F7FE" font-size="19" font-weight="bold">Applied projects</text>
+      <text x="57" y="220" fill="#B7C9E0" font-size="16">POLARCONNECT</text><text x="57" y="246" fill="#B7C9E0" font-size="16">TourInsight</text><text x="57" y="272" fill="#B7C9E0" font-size="16">Smart Sales Analyzers</text>
+    </g><g>
+      <rect x="392" y="145" width="336" height="165" rx="16" fill="#1C2442" stroke="#514D98"/>
+      <text x="413" y="181" fill="#A5A5FF" font-size="30" font-weight="bold">03</text><text x="474" y="179" fill="#F5F7FE" font-size="19" font-weight="bold">Programming practice</text>
+      <text x="413" y="220" fill="#B7C9E0" font-size="16">Python Practice</text><text x="413" y="246" fill="#B7C9E0" font-size="16">C Programming</text><text x="413" y="272" fill="#B7C9E0" font-size="16">Quiz Game (C++)</text>
+    </g><g>
+      <rect x="748" y="145" width="336" height="165" rx="16" fill="#2B2832" stroke="#6D593B"/>
+      <text x="769" y="181" fill="#FFD291" font-size="30" font-weight="bold">01</text><text x="830" y="179" fill="#F5F7FE" font-size="19" font-weight="bold">Engineering design</text>
+      <text x="769" y="220" fill="#B7C9E0" font-size="16">AutoCAD Basic Drawings</text><text x="769" y="246" fill="#B7C9E0" font-size="16">Projections · Dimensioning</text><text x="769" y="272" fill="#B7C9E0" font-size="16">Solids · Engineering graphics</text>
+    </g>
+  </g>
+</svg>
